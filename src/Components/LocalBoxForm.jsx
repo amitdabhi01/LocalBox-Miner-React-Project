@@ -1,4 +1,5 @@
-import React, { useState } from 'react'
+import React, { useState, useContext } from 'react';
+import { localbox } from './LocalBoxContext';
 
 import Container from "react-bootstrap/Container";
 import Form from "react-bootstrap/Form";
@@ -6,7 +7,10 @@ import Row from "react-bootstrap/Row";
 import Col from "react-bootstrap/Col";
 import Button from "react-bootstrap/Button";
 
+
 const LocalBoxForm = () => {
+
+  const { add } = useContext(localbox)
 
   const [input, setInput] = useState({
     title: "",
@@ -29,7 +33,7 @@ const LocalBoxForm = () => {
     add(input);
     setInput({ title: "", amount: "", type: "", category: "" })
   }
-  
+
   return (
     <>
       <Container>

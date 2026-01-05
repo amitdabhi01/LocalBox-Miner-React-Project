@@ -7,9 +7,9 @@ const App = () => {
   return (
     <>
       <LocalBoxContext>
-          <LocalBoxForm/>
-          <LocalBoxList/>
-      <LocalBoxContext/>
+        <LocalBoxForm />
+        <LocalBoxList />
+      </LocalBoxContext>
     </>
   )
 }
