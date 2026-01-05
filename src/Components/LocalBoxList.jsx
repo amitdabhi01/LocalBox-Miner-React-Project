@@ -2,9 +2,7 @@ import React from 'react'
 
 const LocalBoxList = () => {
   return (
-    <>
-        
-    </>
+    <div>LocalBoxList</div>
   )
 }
 

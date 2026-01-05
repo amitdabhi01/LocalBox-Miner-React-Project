@@ -1,14 +1,17 @@
-import React from "react";
-import LocalBoxForm from "./Components/LocalBoxForm";
-import LocalBoxList from "./Components/LocalBoxList";
+import React from 'react'
+import LocalBoxContext from './Components/LocalBoxContext'
+import LocalBoxForm from './Components/LocalBoxForm'
+import LocalBoxList from './Components/LocalBoxList'
 
 const App = () => {
   return (
     <>
-      <LocalBoxForm></LocalBoxForm>
-      <LocalBoxList></LocalBoxList>
+      <LocalBoxContext>
+          <LocalBoxForm/>
+          <LocalBoxList/>
+      <LocalBoxContext/>
     </>
-  );
-};
+  )
+}
 
-export default App;
+export default App
