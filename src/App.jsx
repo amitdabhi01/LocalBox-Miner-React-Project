@@ -1,7 +1,7 @@
-import React from 'react'
-import LocalBoxContext from './Components/LocalBoxContext'
-import LocalBoxForm from './Components/LocalBoxForm'
-import LocalBoxList from './Components/LocalBoxList'
+import React from "react";
+import LocalBoxContext from "./Components/LocalBoxContext";
+import LocalBoxForm from "./Components/LocalBoxForm";
+import LocalBoxList from "./Components/LocalBoxList";
 
 const App = () => {
   return (
@@ -11,7 +11,7 @@ const App = () => {
         <LocalBoxList />
       </LocalBoxContext>
     </>
-  )
-}
+  );
+};
 
-export default App
+export default App;

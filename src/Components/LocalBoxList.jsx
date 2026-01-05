@@ -1,5 +1,5 @@
-import React, { useContext } from 'react'
-import { localbox } from './LocalBoxContext';
+import React, { useContext } from "react";
+import { localbox } from "./LocalBoxContext";
 
 import Container from "react-bootstrap/Container";
 import Table from "react-bootstrap/Table";
@@ -8,9 +8,7 @@ import Row from "react-bootstrap/Row";
 import Col from "react-bootstrap/Col";
 import Button from "react-bootstrap/Button";
 
-
 const LocalBoxList = () => {
-
   const { list, updateData, deleteData } = useContext(localbox);
 
   return (
@@ -19,7 +17,7 @@ const LocalBoxList = () => {
         <h1 className="text-center text-white mb-3">Expenses Data</h1>
         <Table striped bordered hover responsive>
           <thead>
-            <tr className='text-center'>
+            <tr className="text-center">
               <th>Title</th>
               <th>Amount</th>
               <th>Type</th>
@@ -36,10 +34,14 @@ const LocalBoxList = () => {
                   <td>{l.type}</td>
                   <td>{l.category}</td>
                   <td>
-                    <Button variant={warning} onClick={() => updateData(l.id)}>Edit</Button>
+                    <Button variant={warning} onClick={() => updateData(l.id)}>
+                      Edit
+                    </Button>
                   </td>
                   <td>
-                    <Button variant={danger} onClick={() => deleteData(l.id)}>Delete</Button>
+                    <Button variant={danger} onClick={() => deleteData(l.id)}>
+                      Delete
+                    </Button>
                   </td>
                 </tr>
               ))
@@ -52,7 +54,7 @@ const LocalBoxList = () => {
         </Table>
       </Container>
     </>
-  )
-}
+  );
+};
 
 export default LocalBoxList;

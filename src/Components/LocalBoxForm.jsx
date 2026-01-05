@@ -1,5 +1,5 @@
-import React, { useState, useContext } from 'react';
-import { localbox } from './LocalBoxContext';
+import React, { useState, useContext } from "react";
+import { localbox } from "./LocalBoxContext";
 
 import Container from "react-bootstrap/Container";
 import Form from "react-bootstrap/Form";
@@ -7,39 +7,37 @@ import Row from "react-bootstrap/Row";
 import Col from "react-bootstrap/Col";
 import Button from "react-bootstrap/Button";
 
-
 const LocalBoxForm = () => {
-
-  const { add } = useContext(localbox)
+  const { add } = useContext(localbox);
 
   const [input, setInput] = useState({
     title: "",
     amount: "",
     type: "",
     category: "",
-  })
+  });
 
   const handleInput = (field, e) => {
     setInput((prev) => {
       return {
         ...prev,
         [field]: e.target.value,
-      }
-    })
-  }
+      };
+    });
+  };
 
   const handleSubmit = (e) => {
     e.preventtDefault();
     add(input);
-    setInput({ title: "", amount: "", type: "", category: "" })
-  }
+    setInput({ title: "", amount: "", type: "", category: "" });
+  };
 
   return (
     <>
       <Container>
         <h1>Expensses Tracker</h1>
         <Form onSubmit={handleSubmit}>
-          <Row className='justify-content-center align-items-center'>
+          <Row className="justify-content-center align-items-center">
             <Col md={6}>
               <Form.Group
                 className="mb-3"
@@ -116,13 +114,13 @@ const LocalBoxForm = () => {
                   <option value="shopping">Shopping</option>
                 </select>
               </Form.Group>
-              <Button variant='success'>Add</Button>
+              <Button variant="success">Add</Button>
             </Col>
           </Row>
         </Form>
       </Container>
     </>
-  )
-}
+  );
+};
 
-export default LocalBoxForm
+export default LocalBoxForm;
